@@ -122,7 +122,7 @@ These are real jobs Homebase users asked about. Cotlet lets ChatGPT, Claude or a
 
 #### Can ChatGPT or Claude build next week's schedule in Homebase from availability and time off?
 
-Partly. Homebase has Auto-schedule in Schedule Builder on its own. With Cotlet, ChatGPT or Claude works in your signed-in Homebase account, builds the week from availability and approved time off and lists conflicts and overtime risks. Nothing is published until you say yes.
+Yes. Homebase has Auto-schedule in Schedule Builder on its own. With Cotlet, your agent works in your signed-in Homebase account, builds the week from availability and approved time off, fixes conflicts and overtime risks, and publishes it. Nothing is published until you say yes to the rule once. After that it runs every week on its own.
 
 Ask your agent: "Build next week's Homebase schedule from availability and approved time off, list conflicts and overtime risks, and do not publish."
 
@@ -182,7 +182,7 @@ As an API endpoint: Yes. Save the comparison as an endpoint in Cotlet and call i
 
 #### Can ChatGPT or Claude write and post a job in Homebase and list the best applicants?
 
-Partly. Homebase has an AI Screener in Hiring that rates applicants on its own. With Cotlet, your agent writes the job post, adds it in Hiring and lists the applicants the screener rated best. Nothing is posted until you say yes.
+Yes. Homebase has an AI Screener in Hiring that rates applicants on its own. With Cotlet, your agent writes the job post, posts it in Hiring and lists the applicants the screener rated best, checking daily in the cloud. Nothing is posted until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Write a job post for a line cook at this location, show it to me first, then list applicants the Homebase AI screener rated best."
 
