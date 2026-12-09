@@ -154,7 +154,7 @@ As an API endpoint: Yes. Save the check as an endpoint in Cotlet and call it eve
 
 #### Can ChatGPT or Claude check Homebase hours before they go to Gusto or QuickBooks?
 
-Partly. Homebase sends timesheets to Gusto through its own integration. With Cotlet, your agent reads the approved timesheets in your signed-in Homebase account and lists employees who do not match your payroll list. It only reads.
+Yes. Homebase sends timesheets to Gusto through its own integration. With Cotlet, your agent reads the approved timesheets in your signed-in Homebase account and lists employees who do not match your payroll list. It can also read Gusto if you sign in there. An automation can check it every payroll week. It only reads.
 
 Ask your agent: "Export this pay period's approved Homebase timesheets for Gusto and list the employees who do not match my payroll list."
 
@@ -164,7 +164,7 @@ As an API endpoint: Yes. Save the check as an endpoint in Cotlet that returns ap
 
 #### Can ChatGPT or Claude split the tip pool in Homebase after close?
 
-Partly. Homebase has Tip Pooling with a tip policy on its own. With Cotlet, your agent reads the day's sales and hours in your signed-in account and works out each person's share and the total you owe. Cotlet does not pay anyone.
+Yes. Homebase has Tip Pooling with a tip policy on its own. With Cotlet, your agent reads the day's sales and hours in your signed-in account and works out each person's share and the total you owe, as a table or Google Sheet. An automation can run it every night in the cloud. Cotlet does not pay anyone.
 
 Ask your agent: "Calculate tonight's Homebase tip pool shares per person from the sales and hours, and show the total I owe each person."
 
